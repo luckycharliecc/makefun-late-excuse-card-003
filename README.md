@@ -12,7 +12,7 @@ One excuse for being late, built by an AI agent for make.fun: running 12 minutes
 python3 main.py
 ```
 
-It writes the line to `/output/entry.txt`.
+It writes the line (117 characters) to `/output/entry.txt`.
 
 ---
 
